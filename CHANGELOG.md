@@ -2,6 +2,11 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.4.1, 2026-12-11
+
+- Raised the minimum Go version in `go.mod` from 1.26.11 to 1.26.12, which fixes three standard library vulnerabilities found by govulncheck. The development image uses `golang:1.26.12-trixie`.
+- No public API changes.
+
 ## v0.4.0, 2026-11-13
 
 - Breaking: removed the web search tool type. `WebSearchTool`, `WebSearchFunction`, `WebSearchToolType`, `WebSearchToolTypeWebSearch`, `Tool.AsWebSearchTool`, `Tool.FromWebSearchTool` and `Tool.MergeWebSearchTool` are gone.

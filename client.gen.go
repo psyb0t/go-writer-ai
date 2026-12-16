@@ -943,7 +943,7 @@ type CompletionsResponse struct {
 	Model *string `json:"model,omitempty"`
 }
 
-// CompositeContent A union type that can contain either text or image content fragments. This enables chat messages to include mixed content types, allowing users to send both text and images in a single message. Note: Image fragments are only supported with the Palmyra X5 model.
+// CompositeContent A union type that can contain either text or image content fragments. This enables chat messages to include mixed content types, allowing users to send both text and images in a single message. Note: Image fragments are supported with the Palmyra X5 and Palmyra X6 models.
 type CompositeContent struct {
 	union json.RawMessage
 }
@@ -1339,7 +1339,7 @@ type GraphsResponse struct {
 	LastId *openapi_types.UUID `json:"last_id,omitempty"`
 }
 
-// ImageFragment Represents an image content fragment within a chat message. Note: This content type is only supported with the Palmyra X5 model.
+// ImageFragment Represents an image content fragment within a chat message. Note: This content type is supported with the Palmyra X5 and Palmyra X6 models.
 type ImageFragment struct {
 	// ImageUrl The image URL object containing the location of the image.
 	ImageUrl struct {

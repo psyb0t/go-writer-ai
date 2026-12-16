@@ -2,6 +2,10 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.4.2, 2026-12-16
+
+- Update the doc comments on `CompositeContent` and `ImageFragment` to say image fragments work with the Palmyra X5 and Palmyra X6 models.
+
 ## v0.4.1, 2026-12-11
 
 - Raised the minimum Go version in `go.mod` from 1.26.11 to 1.26.12, which fixes three standard library vulnerabilities found by govulncheck. The development image uses `golang:1.26.12-trixie`.
